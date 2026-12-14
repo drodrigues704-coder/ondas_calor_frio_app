@@ -16,4 +16,5 @@ Autor: Daniel Rodrigues
 Este repositório é uma cópia estática para demonstração. Não corre o
 pipeline de dados nem recalcula nada. Também não inclui os dados brutos
 da reanálise CERRA nem o código de processamento do backend. Todos os
-direitos reservados; não é software de código aberto.
+direitos reservados; não é software de código aberto. As condições e as
+licenças dos dados de origem estão em [LICENSE.md](LICENSE.md).
