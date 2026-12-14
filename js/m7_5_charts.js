@@ -219,7 +219,7 @@ function createRegionalChart(labels, values) {
             labels: labels,
             datasets: [
                 {
-                    label: "Série Temporal Regional",
+                    label: "Série temporal regional",
                     data: values,
                     borderColor: colors.border,
                     backgroundColor: colors.background,
@@ -296,7 +296,7 @@ function createPointChart(labels, values) {
             labels: labels,
             datasets: [
                 {
-                    label: "Série Temporal do Ponto",
+                    label: "Série temporal do ponto",
                     data: values,
                     borderColor: colors.border,
                     backgroundColor: colors.background,

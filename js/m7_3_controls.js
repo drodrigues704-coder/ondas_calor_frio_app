@@ -607,8 +607,8 @@ function populateEventSelect() {
     controls.event.innerHTML = "";
 
     const events = [
-        { value: "Heat", label: "Ondas de Calor" },
-        { value: "Cold", label: "Ondas de Frio" }
+        { value: "Heat", label: "Ondas de calor" },
+        { value: "Cold", label: "Ondas de frio" }
     ];
 
     events.forEach((event) => {

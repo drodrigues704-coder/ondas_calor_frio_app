@@ -148,7 +148,7 @@ const EVENTOS = Object.freeze({
 
         id: "Heat",
 
-        label: "Ondas de Calor",
+        label: "Ondas de calor",
 
         descricao:
             "Períodos consecutivos com temperatura máxima acima do limiar climatológico.",
@@ -172,7 +172,7 @@ const EVENTOS = Object.freeze({
 
         id: "Cold",
 
-        label: "Ondas de Frio",
+        label: "Ondas de frio",
 
         descricao:
             "Períodos consecutivos com temperatura mínima abaixo do limiar climatológico.",
@@ -234,7 +234,7 @@ const VARIAVEIS = Object.freeze({
 
         id: "numero_eventos",
 
-        label: "N.º de Eventos",
+        label: "N.º de eventos",
 
         unidade: "eventos"
 
@@ -244,7 +244,7 @@ const VARIAVEIS = Object.freeze({
 
         id: "dias_evento",
 
-        label: "Dias em Evento",
+        label: "Dias em evento",
 
         unidade: "dias"
 
@@ -254,7 +254,7 @@ const VARIAVEIS = Object.freeze({
 
         id: "duracao_max",
 
-        label: "Duração Máxima",
+        label: "Duração máxima",
 
         unidade: "dias"
 
@@ -264,7 +264,7 @@ const VARIAVEIS = Object.freeze({
 
         id: "intensidade_max",
 
-        label: "Intensidade Máxima",
+        label: "Intensidade máxima",
 
         unidade: "°C",
 
@@ -278,7 +278,7 @@ const VARIAVEIS = Object.freeze({
 
         id: "intensidade_total",
 
-        label: "Intensidade Total",
+        label: "Intensidade total",
 
         unidade: "°C"
 

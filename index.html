@@ -56,62 +56,64 @@
         <!-- Painel esquerdo -->
         <aside id="left-panel">
             <section class="panel-content">
-                <h1>🌍 Monitorização de Ondas de Calor e Frio</h1>
+                <h1>Monitorização de Ondas de Calor e Frio</h1>
                 <p class="subtitle">CERRA · Portugal Continental · 1991–2025</p>
 
                 <details id="about-panel">
-                    <summary>ℹ️ Sobre a aplicação</summary>
+                    <summary>Sobre a aplicação</summary>
 
                     <h3>O que é</h3>
                     <p>
-                        Visualização de indicadores climáticos relacionados com ondas de
-                        calor e ondas de frio em Portugal Continental, entre 1991 e 2025,
-                        a partir dos dados de reanálise CERRA (Copernicus).
+                        Esta aplicação mostra indicadores de ondas de calor e de frio em
+                        Portugal Continental, de 1991 a 2025. Os dados são da reanálise
+                        CERRA (Copernicus).
                     </p>
 
                     <h3>Metodologias</h3>
                     <p>
-                        <strong>OMM</strong> — considera-se onda de calor (frio) um período
-                        de pelo menos 6 dias consecutivos em que a temperatura máxima
-                        (mínima) fica mais de 5 °C acima (abaixo) do valor normal para esse
-                        dia do ano, segundo o critério da Organização Meteorológica Mundial.
+                        <strong>OMM.</strong> Uma onda de calor é um período de pelo menos
+                        6 dias consecutivos em que a temperatura máxima fica mais de 5 °C
+                        acima do valor normal para esse dia do ano. Numa onda de frio, é a
+                        temperatura mínima que fica mais de 5 °C abaixo desse valor, também
+                        durante pelo menos 6 dias consecutivos. Este é o critério da
+                        Organização Meteorológica Mundial.
                     </p>
                     <p>
-                        <strong>Percentis</strong> — considera-se onda de calor (frio) um
-                        período de pelo menos 6 dias consecutivos em que a temperatura
-                        máxima (mínima) ultrapassa o percentil 90 (fica abaixo do percentil
-                        10) da climatologia local de cada célula para esse dia do ano.
+                        <strong>Percentis.</strong> Uma onda de calor é um período de pelo
+                        menos 6 dias consecutivos em que a temperatura máxima ultrapassa o
+                        percentil 90 da climatologia local de cada célula para esse dia do
+                        ano. Numa onda de frio, é a temperatura mínima que fica abaixo do
+                        percentil 10, também durante pelo menos 6 dias consecutivos.
                     </p>
                     <p>
                         Os valores normais são calculados para o período de referência
                         1991–2020; os indicadores cobrem a série 1991–2025.
                     </p>
                     <p>
-                        A <strong>intensidade máxima</strong> só existe onde houve ondas:
-                        as zonas sem ondas aparecem a cinzento-esverdeado ("Sem ondas"), e a média
-                        da região, tal como a média e a mediana de longo prazo, contam
-                        apenas as células e os anos com ondas.
+                        A <strong>intensidade máxima</strong> só existe onde houve ondas.
+                        As zonas sem ondas aparecem a cinzento-esverdeado ("Sem ondas").
+                        A média da região conta apenas as células com ondas. A média e a
+                        mediana de longo prazo contam apenas os anos com ondas.
                     </p>
 
                     <h3>Representação no mapa</h3>
                     <p>
-                        A resolução nativa dos dados CERRA é de ~5.5 km. Para uma leitura
-                        mais clara, o mapa aplica uma suavização visual (interpolação
-                        cúbica, o método padrão para superfícies contínuas como
-                        temperatura ou duração) antes de desenhar as isobandas — isto não
-                        acrescenta informação real. As séries temporais usam sempre os
+                        A resolução nativa dos dados CERRA é de ~5.5 km. Antes de
+                        desenhar as isobandas, o mapa suaviza os dados para se ler melhor.
+                        Usa interpolação cúbica, o método padrão para superfícies contínuas
+                        como temperatura ou duração. Esta suavização visual não acrescenta
+                        informação real. As séries temporais usam sempre os
                         valores da grelha nativa, sem suavização.
                     </p>
 
                     <h3>Como usar</h3>
                     <ol>
                         <li>Escolhe a metodologia (OMM ou Percentis).</li>
-                        <li>Escolhe uma região (NUTS II) — o raster só aparece depois de
-                            selecionares uma região.</li>
+                        <li>Escolhe uma região (NUTS II). O raster só aparece depois disso.</li>
                         <li>Escolhe o tipo de evento, a variável, a estatística e o ano.</li>
                         <li>Clica no mapa para veres a série temporal desse ponto exato.</li>
-                        <li>Os botões de download (GeoTIFF e gráficos em CSV e PNG) estão
-                            desativados nesta versão — esta é só uma versão de visualização.</li>
+                        <li>Os botões de download do GeoTIFF e dos gráficos (CSV, PNG) estão
+                            desativados, porque esta versão é só de visualização.</li>
                     </ol>
 
                     <h3>Contacto</h3>
@@ -136,10 +138,10 @@
                     <button type="button" class="segmented-option" data-method="Percentis">Percentis</button>
                 </div>
 
-                <label for="event-select">Tipo de Evento</label>
+                <label for="event-select">Tipo de evento</label>
                 <select id="event-select">
-                    <option value="Heat">Ondas de Calor</option>
-                    <option value="Cold">Ondas de Frio</option>
+                    <option value="Heat">Ondas de calor</option>
+                    <option value="Cold">Ondas de frio</option>
                 </select>
 
                 <label for="variable-select">Variável</label>
@@ -163,7 +165,7 @@
                      algo. Um <button disabled> não dispara "click" no
                      browser, por isso nem é preciso alterar o listener em
                      m7_3_controls.js. -->
-                <button id="download-button" disabled title="Download desativado — esta versão é só de visualização.">📥 Download GeoTIFF</button>
+                <button id="download-button" disabled title="Download desativado. Esta versão é só de visualização.">Download GeoTIFF</button>
             </section>
         </aside>
 
@@ -187,28 +189,28 @@
         <!-- Painel direito -->
         <aside id="right-panel">
             <section class="panel-content">
-                <h2>Série Temporal Regional</h2>
+                <h2>Série temporal regional</h2>
                 <div class="chart-box">
                     <div id="regional-chart-status" class="chart-status" role="status"></div>
                     <canvas id="regional-chart" height="220"></canvas>
                 </div>
                 <!-- Como o Download GeoTIFF: visíveis, mas desativados (só visualização). -->
                 <div class="chart-downloads">
-                    <button type="button" class="chart-download" disabled title="Download desativado — esta versão é só de visualização."
+                    <button type="button" class="chart-download" disabled title="Download desativado. Esta versão é só de visualização."
                         aria-label="Download CSV da série regional">Download CSV</button>
-                    <button type="button" class="chart-download" disabled title="Download desativado — esta versão é só de visualização."
+                    <button type="button" class="chart-download" disabled title="Download desativado. Esta versão é só de visualização."
                         aria-label="Download PNG da série regional">Download PNG</button>
                 </div>
                 <hr>
-                <h2>Série Temporal do Ponto</h2>
+                <h2>Série temporal do ponto</h2>
                 <div class="chart-box">
                     <div id="point-chart-status" class="chart-status" role="status"></div>
                     <canvas id="point-chart" height="220"></canvas>
                 </div>
                 <div class="chart-downloads">
-                    <button type="button" class="chart-download" disabled title="Download desativado — esta versão é só de visualização."
+                    <button type="button" class="chart-download" disabled title="Download desativado. Esta versão é só de visualização."
                         aria-label="Download CSV da série do ponto">Download CSV</button>
-                    <button type="button" class="chart-download" disabled title="Download desativado — esta versão é só de visualização."
+                    <button type="button" class="chart-download" disabled title="Download desativado. Esta versão é só de visualização."
                         aria-label="Download PNG da série do ponto">Download PNG</button>
                 </div>
             </section>
