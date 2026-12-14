@@ -454,9 +454,15 @@ function updateYearSliderState() {
 
     if (!annualMode) {
 
+        const estatistica = ESTATISTICAS.find(
+
+            (item) => item.id === APP_STATE.estatistica
+
+        );
+
         controls.yearValue.textContent =
 
-            APP_STATE.estatistica;
+            estatistica?.label ?? APP_STATE.estatistica;
 
     }
 

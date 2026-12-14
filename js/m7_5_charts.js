@@ -243,7 +243,7 @@ function createRegionalChart(labels, values) {
                 tooltip: { enabled: false },
                 title: {
                     display: true,
-                    text: "Evolução Temporal Regional",
+                    text: "Evolução temporal regional",
                     color: "#c5cbd6"
                 }
             },
@@ -320,7 +320,7 @@ function createPointChart(labels, values) {
                 tooltip: { enabled: false },
                 title: {
                     display: true,
-                    text: "Evolução Temporal do Ponto",
+                    text: "Evolução temporal do ponto",
                     color: "#c5cbd6"
                 }
             },
